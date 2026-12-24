@@ -32,8 +32,22 @@ npm run demo
 
 **Remix:** add `StudentManagement.sol` at https://remix.ethereum.org, compile with any Solidity 0.8.x compiler, and deploy to a Remix VM environment.
 
-## Output
+## Screenshots (Remix)
 
-Console output of `npm run demo` on the local Ganache chain:
+**1. Student added** (`addStudent` transaction successful)
+
+![addStudent transaction](screenshots/add.png)
+
+**2. Student updated** (`updateStudent` transaction successful)
+
+![updateStudent transaction](screenshots/update.png)
+
+**3. Student retrieved** (`getStudent(1)` returns the updated data)
+
+![getStudent result](screenshots/get-updated.png)
+
+## Local test output (Ganache)
+
+Console output of `npm run demo`:
 
 ![Output of npm run demo](screenshots/ganache-output.png)

@@ -36,18 +36,18 @@ npm run demo
 
 **1. Student added** (`addStudent` transaction successful)
 
-![addStudent transaction](screenshots/add.png)
+![addStudent transaction](add.png)
 
 **2. Student updated** (`updateStudent` transaction successful)
 
-![updateStudent transaction](screenshots/update.png)
+![updateStudent transaction](update.png)
 
 **3. Student retrieved** (`getStudent(1)` returns the updated data)
 
-![getStudent result](screenshots/get-updated.png)
+![getStudent result](get-updated.png)
 
 ## Local test output (Ganache)
 
 Console output of `npm run demo`:
 
-![Output of npm run demo](screenshots/ganache-output.png)
+![Output of npm run demo](ganache-output.png)
